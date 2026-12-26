@@ -1,0 +1,17 @@
+{
+ "name": "pt4_strl",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight reference",
+ "metric": "linear probe balanced accuracy (5 KITTI object classes)",
+ "value": 0.9063,
+ "chance": 0.8999,
+ "first10_loss": 0.50631,
+ "last10_loss": 0.18272,
+ "gpu_h": 1.307,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 16:58",
+ "notes": "STRL (Huang et al. 2021): BYOL between two views of one object. Workshop: synthetic views only (rotation, scale, jitter, crop, cut-out); the paper's temporal pairs are not available for these crops; 40000 steps, batch 128, 7569 train objects; peak VRAM 7.0 GiB; seed 777"
+}
