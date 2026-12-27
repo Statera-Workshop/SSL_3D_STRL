@@ -7,7 +7,7 @@
 | Learning paradigm (method) | self_supervised |
 | weights_origin | workshop (trained here) |
 | evidence_level | smoke |
-| S verdict | **pass** (see table below) |
+| S verdict | **pass**, seed repeats 4/4 pass (see table below) |
 | Training / inference / checkpoint / functional validation | S check only / not_tested / not published / not_tested |
 <!-- registry:end -->
 
@@ -22,6 +22,7 @@ Part of the *Physical AI* model library of **Statera-Workshop** (PAI-SG Phase 4)
 | Metric | linear probe balanced accuracy (5 KITTI object classes) = **0.9063** (reference: chance / trivial baseline = 0.8999) |
 | Training loss, first 10 % → last 10 % | 0.50631 → 0.18272 |
 | Compute | 1.307 GPU-h on one RTX 4090, seed 777 |
+| Seed repeats (778-781) | 4/4 pass |
 
 ![training loss](results/curve.png)
 
